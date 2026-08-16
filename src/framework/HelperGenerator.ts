@@ -1,4 +1,4 @@
-import { DeployedDiamondData, Diamond } from "@diamondslab/diamonds";
+import { DeployedDiamondData, Diamond } from "@geniusventures/diamonds";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
 import { HardhatRuntimeEnvironment } from "hardhat/types";
 import { join } from "path";
@@ -38,7 +38,7 @@ export class HelperGenerator {
     networkName: string,
     chainId: number,
     deploymentData: DeployedDiamondData,
-    diamond?: any // Diamond instance from @diamondslab/hardhat-diamonds
+    diamond?: any // Diamond instance from @geniusventures/hardhat-diamonds
   ): Promise<string> {
     Logger.section("Generating Diamond Deployment Helper");
 

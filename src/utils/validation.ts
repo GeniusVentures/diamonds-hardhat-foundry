@@ -47,8 +47,8 @@ export function validatePeerDependency(packageName: string): boolean {
  */
 export function validatePeerDependencies(): void {
   const requiredDeps = [
-    "@diamondslab/diamonds",
-    "@diamondslab/hardhat-diamonds",
+    "@geniusventures/diamonds",
+    "@geniusventures/hardhat-diamonds",
   ];
 
   const missing: string[] = [];

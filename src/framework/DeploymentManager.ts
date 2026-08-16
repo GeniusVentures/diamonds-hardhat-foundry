@@ -1,8 +1,8 @@
-import { Diamond } from "@diamondslab/diamonds/core";
+import { Diamond } from "@geniusventures/diamonds/core";
 import {
   LocalDiamondDeployer,
   LocalDiamondDeployerConfig,
-} from "@diamondslab/hardhat-diamonds/dist/lib";
+} from "@geniusventures/hardhat-diamonds/dist/lib";
 import "@nomicfoundation/hardhat-ethers";
 import { existsSync } from "fs";
 import type { HardhatRuntimeEnvironment } from "hardhat/types";
@@ -12,7 +12,7 @@ import { Logger } from "../utils/logger";
 /**
  * DeploymentManager - Manages Diamond deployment lifecycle for Forge testing
  * 
- * Uses LocalDiamondDeployer from @diamondslab/hardhat-diamonds peer dependency
+ * Uses LocalDiamondDeployer from @geniusventures/hardhat-diamonds peer dependency
  * for portable, dependency-managed Diamond deployments.
  */
 export class DeploymentManager {
@@ -58,7 +58,7 @@ export class DeploymentManager {
         return await deployer.getDiamond();
       } catch (error) {
         throw new Error(
-          `Failed to load deployment. Ensure @diamondslab/hardhat-diamonds is installed.\n` +
+          `Failed to load deployment. Ensure @geniusventures/hardhat-diamonds is installed.\n` +
           `Error: ${error instanceof Error ? error.message : String(error)}`
         );
       }
@@ -96,7 +96,7 @@ export class DeploymentManager {
       return diamond;
     } catch (error) {
       throw new Error(
-        `Failed to deploy diamond. Ensure @diamondslab/hardhat-diamonds is installed.\n` +
+        `Failed to deploy diamond. Ensure @geniusventures/hardhat-diamonds is installed.\n` +
         `Error: ${error instanceof Error ? error.message : String(error)}`
       );
     }
@@ -140,7 +140,7 @@ export class DeploymentManager {
 
       return await deployer.getDiamond();
     } catch (error) {
-      Logger.error(`Failed to get deployment. Ensure @diamondslab/hardhat-diamonds is installed: ${error}`);
+      Logger.error(`Failed to get deployment. Ensure @geniusventures/hardhat-diamonds is installed: ${error}`);
       return null;
     }
   }

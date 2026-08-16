@@ -1,13 +1,12 @@
 {
-  "name": "@diamondslab/diamonds-hardhat-foundry",
-  "version": "2.4.0",
+  "name": "@geniusventures/diamonds-hardhat-foundry",
+  "version": "2.4.0-gv.1",
   "description": "Hardhat plugin that integrates Foundry testing with Diamond proxy contracts, providing deployment helpers and fuzzing support",
   "repository": {
     "type": "git",
-    "url": "https://github.com/diamondslab/diamonds-hardhat-foundry",
-    "directory": "packages/diamonds-hardhat-foundry"
+    "url": "https://github.com/GeniusVentures/diamonds-hardhat-foundry"
   },
-  "homepage": "https://github.com/diamondslab/diamonds-hardhat-foundry",
+  "homepage": "https://github.com/GeniusVentures/diamonds-hardhat-foundry",
   "author": "Am0rfu5",
   "license": "MIT",
   "main": "dist/index.js",
@@ -68,14 +67,17 @@
     "typescript": "~5.0.0"
   },
   "peerDependencies": {
-    "@diamondslab/diamonds": "workspace:^",
-    "@diamondslab/hardhat-diamonds": "workspace:^",
     "@nomicfoundation/hardhat-ethers": "^3.0.8",
     "ethers": "^6.0.0",
-    "hardhat": "^2.26.0"
+    "hardhat": "^2.26.0",
+    "@geniusventures/diamonds": "1.3.2-gv.1",
+    "@geniusventures/hardhat-diamonds": "1.1.15-gv.1"
   },
   "dependencies": {
     "picocolors": "^1.1.0"
   },
-  "packageManager": "yarn@4.10.3"
+  "packageManager": "yarn@4.10.3",
+  "publishConfig": {
+    "access": "public"
+  }
 }
